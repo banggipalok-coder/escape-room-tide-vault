@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDE VAULT — every lock raises the water</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>TIDE VAULT</h1>
+  <p class="tagline">Every lock you open raises the water one mark. Escape dry, wet — or swimming.</p>
+  <nav id="rooms">
+    <button data-room="antechamber">Floodgate Antechamber</button>
+    <button data-room="pump">Pump Room</button>
+    <button data-room="loft">Chart Loft</button>
+    <button data-room="library">Drowned Library</button>
+    <button data-room="bilge">Engine Bilge</button>
+    <button data-room="vault">Vault Door</button>
+  </nav>
+</header>
+<main>
+  <canvas id="scene" width="1280" height="720" aria-label="Tide Vault escape room scene. Tab cycles hotspots, Enter activates."></canvas>
+  <section id="panel" hidden></section>
+  <p id="message" role="status"></p>
+  <div id="inventory"></div>
+  <p class="controls">
+    <button id="hintBtn">Hint: next solvable lock</button>
+    <button id="restartBtn">Restart</button>
+    <span>Mouse or Tab + Enter. 6 rooms · 36 locks · 96 hotspots · 29 tools · 3 endings · 1 parrot who remembers.</span>
+  </p>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

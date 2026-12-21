@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0a1420; color: #eaf3fb; }
+header { padding: 10px 18px 4px; }
+h1 { margin: 0; font-size: 30px; letter-spacing: 2px; color: #ffdf6b; }
+.tagline { margin: 2px 0 8px; color: #bfe3ff; font-size: 15px; }
+nav button, .controls button, #panel button { background: #17324d; color: #eaf3fb; border: 1px solid #3f6d99; border-radius: 8px; padding: 6px 12px; margin: 2px; cursor: pointer; font-size: 14px; }
+nav button:hover, .controls button:hover, #panel button:hover { background: #21507a; }
+main { padding: 6px 18px 18px; max-width: 1320px; margin: 0 auto; }
+canvas { width: min(100%, calc((100vh - 310px) * 1.7778)); height: auto; display: block; margin: 0 auto; border: 3px solid #3f6d99; border-radius: 10px; background: #10202f; }
+canvas:focus { outline: 3px solid #ffdf6b; }
+#panel { background: #12283e; border: 2px solid #ffdf6b; border-radius: 10px; padding: 12px 16px; margin-top: 10px; }
+#panel h2 { margin: 0 0 6px; color: #ffdf6b; }
+#message { background: #0d2033; border-left: 4px solid #54c8ff; padding: 10px 14px; border-radius: 6px; min-height: 44px; font-size: 16px; }
+#inventory { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; background: #12283e; padding: 8px 12px; border-radius: 8px; }
+.invItem { background: #274b6d; color: #fff; border: 1px solid #6fa8d8; border-radius: 16px; padding: 4px 10px; cursor: pointer; }
+.timer { margin-left: auto; font-weight: 700; color: #ffdf6b; }
+.keypadDisplay { font-family: monospace; font-size: 28px; background: #0d2b1d; color: #7dffb0; padding: 8px; width: 200px; text-align: center; border-radius: 6px; margin-bottom: 8px; }
+.keypadGrid { display: grid; grid-template-columns: repeat(3, 56px); gap: 6px; }
+.dialGrid { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.dialSeq { font-size: 22px; min-height: 30px; }
+.controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; color: #bfe3ff; }
